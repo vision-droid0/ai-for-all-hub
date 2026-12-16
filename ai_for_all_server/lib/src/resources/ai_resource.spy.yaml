@@ -1,0 +1,10 @@
+class: AiResource
+table: ai_resource
+fields:
+  title: String
+  category: String
+  description: String
+  url: String
+  authorName: String
+  upvotes: int
+  createdAt: DateTime

@@ -1,0 +1,11 @@
+name: _
+publish_to: none
+
+environment:
+  sdk: '^3.12.2'
+
+workspace:
+  - ai_for_all_client
+  - ai_for_all_server
+  - ai_for_all_flutter
+

@@ -1,0 +1,8 @@
+class: PromptTemplate
+table: prompt_template
+fields:
+  title: String
+  useCase: String
+  promptText: String
+  authorName: String
+  createdAt: DateTime
